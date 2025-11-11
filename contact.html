@@ -1,0 +1,103 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — EYEONIC</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+
+
+
+
+
+  <!-- EYEONIC Contact Section -->
+  <section id="contact" class="eyeonic-contact">
+    <div class="container">
+      <!-- Left Side (Form + Info) -->
+      <div class="contact-left">
+        <h2 class="contact-heading">CONTACT US — EYEONIC</h2>
+        <p class="sub">Questions about frames, lenses, or fittings? Send us a message — we’ll respond soon.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="row">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="name" required placeholder="Your name">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" required placeholder="you@domain.com">
+            </label>
+          </div>
+
+          <div class="row">
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" id="phone" placeholder="+92 3xx xxx xxxx">
+            </label>
+            <label>
+              <span>Interest</span>
+              <select name="interest" id="interest">
+                <option value="">Select — frames / lenses / appointment</option>
+                <option value="frames">Frames</option>
+                <option value="lenses">Lenses</option>
+                <option value="appointment">Appointment / Fitting</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" id="message" rows="5" placeholder="Tell us what you’re looking for..."></textarea>
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="btn">Send Message</button>
+            <div id="formStatus" role="status"></div>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>Visit us</strong></p>
+          <p>📍 EYEONIC Store — [Your Street], [City], [Country]</p>
+          <p>📞 <a href="tel:+923001234567">+92 300 1234567</a> | ✉️ <a href="eyeonic@gmail.com">eyeonic@gmail.com</a></p>
+          <p>⏰ Mon–Sat: 10:00 — 19:00</p>
+        </div>
+      </div>
+
+      <!-- Right Side (Map) -->
+      <aside class="contact-right">
+        <h3 class="map-title">Our Location</h3>
+        <div class="map-wrap">
+          <!-- Replace the src below with your own Google Maps embed link -->
+          <iframe 
+            title="EYEONIC location map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.9626444041446!2d67.0217725!3d24.865125400000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e1358629bf7%3A0x57ab3d0f80a8c4e!2zVGhlIENlbnRyYWwgTWFsbCAmIFBsYXphINiv24wg2LPbjNmG2bnYsdmEINmF2KfZhCDYp9uM2YbaiCDZvtmE2KfYstuB!5e0!3m2!1sen!2s!4v1762859836165!5m2!1sen!2s"
+            width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+
+
+        <div class="mini-places">
+          <p><strong>Nearest landmark:</strong> [e.g., Central Mall]</p>
+          <p><strong>Parking:</strong> Street + private lot available</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  
+</body>
+</html>
